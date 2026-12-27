@@ -14,5 +14,10 @@ public class RDX_10_Quiz_inc_dec {
         int y = 7;
         int x = ++y*8;
         System.out.println(x);
+
+         // Q.
+
+        char z = 'B';
+        System.out.println(++z);
     }
 }
