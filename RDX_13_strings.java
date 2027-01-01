@@ -23,7 +23,7 @@ public class RDX_13_strings {
         String st = sc.nextLine();
 
         System.out.println(st);
-        System.out.println(name);
+        //System.out.println(name);
 
 
         sc.close();
